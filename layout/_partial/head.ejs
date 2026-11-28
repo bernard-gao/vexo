@@ -22,18 +22,7 @@
   <% if (theme.comment === 'gitment') { %>
     <%- css('css/plugins/gitment.css') %>
   <% } %>
-  <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-  <script src="//cdnjs.cloudflare.com/ajax/libs/geopattern/1.2.3/js/geopattern.min.js"></script>
-  <script src="//cdnjs.cloudflare.com/ajax/libs/nprogress/0.2.0/nprogress.min.js"></script>
-  <% if (theme.qrcode) { %>
-    <%- js('js/qrious') %>
-  <% } %>
-  <% if (theme.comment === 'gitment') { %>
-    <%- js('js/gitment') %>
-  <% } %>
-  <%- partial('_third-party/mathjax') %>
-  <%- partial('_third-party/google_analytics') %>
-  <%- partial('_third-party/localsearch') %>
+
 </head>
 <div class="wechat-share">
   <img src="/css/images/logo.png" />
