@@ -15,7 +15,10 @@
     <% } %>
   </p>
 </footer>
-
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/geopattern/1.2.3/js/geopattern.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/nprogress/0.2.0/nprogress.min.js"></script>
+  
 <script>
   function async(u, c) {
     var d = document, t = 'script',
@@ -66,10 +69,7 @@
     })();
 </script>
 <% } %>
-<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-<script src="//cdnjs.cloudflare.com/ajax/libs/geopattern/1.2.3/js/geopattern.min.js"></script>
-<script src="//cdnjs.cloudflare.com/ajax/libs/nprogress/0.2.0/nprogress.min.js"></script>
-  
+
 <%- js('js/script') %>
 <% if (theme.qrcode) { %>
   <%- js('js/qrious') %>
